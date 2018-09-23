@@ -19,6 +19,7 @@
 |-Score|-4|-4||
 |Total|41|20||
 
+# Justifications:
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |1|Safety|+19|As it operates in a particular place and inside the edges of machine|
@@ -26,3 +27,8 @@
 ||Portability|+7|As no heavy parts are used to design the product it is easily portable|
 ||Use of standard parts|+16|Use of standard parts-servo motor, arduino and belt mechanism|
 ||Cost|-4|As standard parts are used cost of model is more compared to datum|
+|1|Safety|0| |
+||Ease of use|0| |
+||Portability|0| |
+||Use of standard parts|0| |
+||Cost|0||
