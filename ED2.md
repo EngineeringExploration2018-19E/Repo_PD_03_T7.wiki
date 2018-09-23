@@ -12,7 +12,9 @@
 
 ## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions: 
 
-![6](https://user-images.githubusercontent.com/42475717/45267442-46d3b480-b421-11e8-8d9b-7fe8663043ae.PNG)
+![morph1](https://user-images.githubusercontent.com/42475717/45927282-e004cf80-bee5-11e8-853a-ddd268a7e2df.PNG)
+![morph2](https://user-images.githubusercontent.com/42475717/45927283-e09d6600-bee5-11e8-8999-7c89e34caec3.PNG)
+
 ## Task 2.7: In the above table draw the selection path showing the concepts .Draw the four conceptual models below:
 ###  Concept 1:
 ![7](https://user-images.githubusercontent.com/42475717/45267443-476c4b00-b421-11e8-9ce7-11cc6a906db5.PNG)
