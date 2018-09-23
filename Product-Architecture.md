@@ -1,22 +1,22 @@
 # Conceptual Designs:
-###  Concept 1:
+###  Design 1:
 ![7](https://user-images.githubusercontent.com/42475717/45267443-476c4b00-b421-11e8-9ce7-11cc6a906db5.PNG)
 
                                      Fig.1.1 Plotter drawing robot 
 
- ###  Concept 2:
+ ###  Design 2:
  
 ![10](https://user-images.githubusercontent.com/42475717/45267446-49360e80-b421-11e8-9ba9-3a2a6f24e24a.PNG)
 
 
                                       Fig.1.2 Arm drawing robot
- ###  Concept 3:
+ ###  Design 3:
 ![d3](https://user-images.githubusercontent.com/42475717/45927688-9fa85000-beeb-11e8-967b-a2f5b9410686.jpg)
  
   
 
                                       Fig.1.3 Sand drawing robot
- ###  Concept 4:
+ ###  Design 4:
 ![d4](https://user-images.githubusercontent.com/42475717/45927689-a040e680-beeb-11e8-9eea-1a252e35baae.jpg) 
 
                                     Fig.1.4 Crankset robot
