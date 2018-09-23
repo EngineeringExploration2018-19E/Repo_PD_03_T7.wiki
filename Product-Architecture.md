@@ -1,5 +1,21 @@
 # Conceptual Designs:
+###  Concept 1:
+![7](https://user-images.githubusercontent.com/42475717/45267443-476c4b00-b421-11e8-9ce7-11cc6a906db5.PNG)
 
+                                     Fig.1.1 Plotter drawing robot 
+
+ ###  Concept 2:
+![8](https://user-images.githubusercontent.com/42475717/45267444-4804e180-b421-11e8-88d2-e45fc518618c.PNG)
+
+                                      Fig1.2 Turtle robot
+ ###  Concept 3:
+![9](https://user-images.githubusercontent.com/42475717/45267445-4804e180-b421-11e8-9c4b-9ae59335005a.PNG)
+
+                                      Fig.1.3 Ressam robot
+ ###  Concept 4:
+![10](https://user-images.githubusercontent.com/42475717/45267446-49360e80-b421-11e8-9ba9-3a2a6f24e24a.PNG)
+
+                                    Fig.1.4 Arm drawing robot
 # Weightage for the stated objectives:
 |Objectives|Weightage|
 |----------|---------|
