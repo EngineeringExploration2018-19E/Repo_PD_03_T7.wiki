@@ -32,3 +32,13 @@
 ||Portability|0| |
 ||Use of standard parts|0| |
 ||Cost|0||
+|3|Safety|+19| |
+||Ease of use|+14| |
+||Portability|+7| |
+||Use of standard parts|+16| |
+||Cost|-4| |
+|4|Safety|+19| |
+||Ease of use|+14| |
+||Portability|+7| |
+||Use of standard parts|+16| |
+||Cost|-4| |
