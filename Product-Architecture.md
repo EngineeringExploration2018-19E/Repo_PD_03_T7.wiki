@@ -5,19 +5,21 @@
                                      Fig.1.1 Plotter drawing robot 
 
  ###  Concept 2:
-  
-
-
-
-                                      Fig1.2 Turtle robot
- ###  Concept 3:
-  
-
-                                      Fig.1.3 Ressam robot
- ###  Concept 4:
+ 
 ![10](https://user-images.githubusercontent.com/42475717/45267446-49360e80-b421-11e8-9ba9-3a2a6f24e24a.PNG)
 
-                                    Fig.1.4 Arm drawing robot
+
+                                      Fig1.2 Arm drawing robot
+ ###  Concept 3:
+![d3](https://user-images.githubusercontent.com/42475717/45927688-9fa85000-beeb-11e8-967b-a2f5b9410686.jpg)
+ 
+  
+
+                                      Fig.1.3 Sand drawing robot
+ ###  Concept 4:
+![d4](https://user-images.githubusercontent.com/42475717/45927689-a040e680-beeb-11e8-9eea-1a252e35baae.jpg) 
+
+                                    Fig.1.4 
 # Weightage for the stated objectives:
 |Objectives|Weightage|
 |----------|---------|
