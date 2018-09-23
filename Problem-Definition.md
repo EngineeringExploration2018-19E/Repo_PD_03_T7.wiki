@@ -26,7 +26,7 @@ Robot artist
 |1.How much does it cost?| |	
 |2.How will be the robot operated?(automatic, remote, program)|Identify client’s objective|
 |3.What other features you expect?| |
-|4.Whether it is used for factory purpose or for your personal use?| |
+|4.Whether it is used for factory for your personal use?| |
 |5.Whether it should draw the shading or outline is enough?| |
 
 |Questions such as|This question helps the designer to|
@@ -77,7 +77,7 @@ Priority among various objective is set through a technique called pair-wise com
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows:-
 ## Revised Problem Definition:
-“In an art and craft supply store there is need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable  and user friendly .This robot must be useful for factory purpose and robot should draw only the outline .”
+“In an art and craft supply store there is need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable  and user friendly.Robot should draw only the outline .”
 
 ## 1.3 Identify constraints
 
@@ -88,7 +88,7 @@ Based on the information gathered through interaction with client, initial surve
 
 
 ## Revised problem definition:
- In an art and craft supply store there is a need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable user friendly and robot must be useful for factory purpose. Robot should draw only the outline and cost of the robot should be less than Rs.4000 and weight of the robot should not exceed 3000gm and it should draw shape and patterns instructed by the designer .
+ In an art and craft supply store there is a need for a machine which draws given shape and patterns on a paper for further use which should be safe, affordable user friendly.Robot should draw only the outline and cost of the robot should be less than Rs.4000 and weight of the robot should not exceed 3000gm and it should draw shape and patterns instructed by the designer .
 
 ## 1.4 Identify functions
 
@@ -101,7 +101,7 @@ Based on the information gathered through interaction with client, initial surve
 
 
 ## Revised problem definition:
-“In an art and craft supply store there is a need for a machine which draws given shape and patterns on paper for further use which should be safe, affordable, user friendly. Robot must be useful for factory purpose and it should draw only the outline. Cost of the robot should be less than Rs.4000 and weight of robot should not exceed 3000gm. Robot should work at least for 3 hours and  it should  draw shape and pattern give by the designer.Robot should sense the presence of paper and marker and should give notification if system goes wrong.Robot should run automatically and should have lighting system to indicate on/off mechanism.”
+“In an art and craft supply store there is a need for a machine which draws given shape and patterns on paper for further use which should be safe, affordable, user friendly. It should draw only the outline. Cost of the robot should be less than Rs.4000 and weight of robot should not exceed 3000gm. Robot should work at least for 3 hours and  it should  draw shape and pattern give by the designer.Robot should sense the presence of paper and marker and should give notification if system goes wrong.Robot should run automatically and should have lighting system to indicate on/off mechanism.”
 
 
 
