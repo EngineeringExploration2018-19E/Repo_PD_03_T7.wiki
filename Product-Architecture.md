@@ -32,11 +32,11 @@
 ||Portability|0| |
 ||Use of standard parts|0| |
 ||Cost|0||
-|3|Safety|+19| |
-||Ease of use|+14| |
-||Portability|+7| |
-||Use of standard parts|+16| |
-||Cost|-4| |
+|3|Safety|0|As it move on sand for designing |
+||Ease of use|+7|When compare to datum easy to use |
+||Portability|-7|Not easy to carry as it is large in size when compared to datum |
+||Use of standard parts|+16|Servo motors, arduino and wheels for movement |
+||Cost|-4|More costly than the datum |
 |4|Safety|+19| |
 ||Ease of use|+14| |
 ||Portability|+7| |
