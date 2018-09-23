@@ -27,7 +27,7 @@
 ||Portability|+7|As no heavy parts are used to design the product it is easily portable|
 ||Use of standard parts|+16|Use of standard parts-servo motor, arduino and belt mechanism|
 ||Cost|-4|As standard parts are used cost of model is more compared to datum|
-|1|Safety|0| |
+|2|Safety|0| |
 ||Ease of use|0| |
 ||Portability|0| |
 ||Use of standard parts|0| |
