@@ -5,11 +5,13 @@
                                      Fig.1.1 Plotter drawing robot 
 
  ###  Concept 2:
-![8](https://user-images.githubusercontent.com/42475717/45267444-4804e180-b421-11e8-88d2-e45fc518618c.PNG)
+  
+
+
 
                                       Fig1.2 Turtle robot
  ###  Concept 3:
-![9](https://user-images.githubusercontent.com/42475717/45267445-4804e180-b421-11e8-9c4b-9ae59335005a.PNG)
+  
 
                                       Fig.1.3 Ressam robot
  ###  Concept 4:
