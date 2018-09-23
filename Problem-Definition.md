@@ -26,7 +26,7 @@ Robot artist
 |1.How much does it cost?| |	
 |2.How will be the robot operated?(automatic, remote, program)|Identify client’s objective|
 |3.What other features you expect?| |
-|4.Whether it is used for factory for your personal use?| |
+|4.Whether it is used for your personal use?| |
 |5.Whether it should draw the shading or outline is enough?| |
 
 |Questions such as|This question helps the designer to|
