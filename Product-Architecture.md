@@ -19,7 +19,7 @@
  ###  Concept 4:
 ![d4](https://user-images.githubusercontent.com/42475717/45927689-a040e680-beeb-11e8-9eea-1a252e35baae.jpg) 
 
-                                    Fig.1.4 
+                                    Fig.1.4 Crankset robot
 # Weightage for the stated objectives:
 |Objectives|Weightage|
 |----------|---------|
