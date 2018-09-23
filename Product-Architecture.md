@@ -10,14 +10,14 @@
 # PUGH Chart:
 |Objectives|Design Idea 1|Designs Idea 2|Designs Idea 3|Designs Idea 4|
 |-------------|-----------------|-----------------|-----------------|-----------------|
-|Safety|+|Datum|0||
-|Ease of use|++|Datum|+||
-|Portability|+|Datum|-||
-|Use of standard parts|++|Datum|++||
-|Cost|-|Datum|-||
-|+Score|45||24|
-|-Score|-4||-4|
-|Total|41||20|
+|Safety|+|Datum|0|-|
+|Ease of use|++|Datum|+|++|
+|Portability|+|Datum|-|++|
+|Use of standard parts|++|Datum|++|+|
+|Cost|-|Datum|-|+|
+|+Score|45||24|36|
+|-Score|4||4|9|
+|Total|41||20|25|
 
 # Justifications:
 |Design Idea No.|Objective|Score given|Justification|
@@ -37,8 +37,8 @@
 ||Portability|-7|Not easy to carry as it is large in size when compared to datum |
 ||Use of standard parts|+16|Servo motors, arduino and wheels for movement |
 ||Cost|-4|More costly than the datum |
-|4|Safety|+19| |
-||Ease of use|+14| |
-||Portability|+7| |
-||Use of standard parts|+16| |
-||Cost|-4| |
+|4|Safety|-9|Machine parts are delicate |
+||Ease of use|+14|It is automatic and easy to use |
+||Portability|+14|Small and light weight|
+||Use of standard parts|+4| Crank set mechanism and servomotors are used|
+||Cost|+4|It is cost efficient |
