@@ -15,9 +15,9 @@
 |Portability|+|Datum|-||
 |Use of standard parts|++|Datum|++||
 |Cost|-|Datum|-||
-|+Score|45|24||
-|-Score|-4|-4||
-|Total|41|20||
+|+Score|45||24|
+|-Score|-4||-4|
+|Total|41||20|
 
 # Justifications:
 |Design Idea No.|Objective|Score given|Justification|
