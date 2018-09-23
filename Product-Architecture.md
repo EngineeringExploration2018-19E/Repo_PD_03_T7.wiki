@@ -8,7 +8,7 @@
 |Cost|4|
 
 # PUGH Chart:
-|Objectives|Designs Idea 1|Designs Idea 2|Designs Idea 3|Designs Idea 4|
+|Objectives|Design Idea 1|Designs Idea 2|Designs Idea 3|Designs Idea 4|
 |-------------|-----------------|-----------------|-----------------|-----------------|
 |Safety|+|Datum|0||
 |Ease of use|++|Datum|+||
@@ -18,3 +18,11 @@
 |+Score|45|24||
 |-Score|-4|-4||
 |Total|41|20||
+
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+|1|Safety|+19|As it operates in a particular place and inside the edges of machine|
+||Ease of use|+14|As servo motor and arduino programing is used, it is easy to use|
+||Portability|+7|As no heavy parts are used to design the product it is easily portable|
+||Use of standard parts|+16|Use of standard parts-servo motor, arduino and belt mechanism|
+||Cost|-4|As standard parts are used cost of model is more compared to datum|
