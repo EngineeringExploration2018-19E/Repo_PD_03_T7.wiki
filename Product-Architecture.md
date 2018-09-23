@@ -30,7 +30,7 @@
 |Cost|4|
 
 # PUGH Chart:
-|Objectives|Design Idea 1|Designs Idea 2|Designs Idea 3|Designs Idea 4|
+|Objectives|Design Idea 1( Plotter drawing robot )|Designs Idea 2(Arm drawing robot)|Designs Idea 3(Sand drawing robot)|Designs Idea 4(Crankset robot)|
 |-------------|-----------------|-----------------|-----------------|-----------------|
 |Safety|+|Datum|0|-|
 |Ease of use|++|Datum|+|++|
