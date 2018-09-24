@@ -68,6 +68,10 @@
 ||Use of standard parts|+4| Crank set mechanism and servomotors are used|
 ||Cost|+4|It is cost efficient |
 
+
 ![51](https://user-images.githubusercontent.com/42475717/45953139-0c8c1a80-bfbe-11e8-8634-ef661c5f89b9.PNG)
 
- 
+# Geometrical Layout:
+
+![geomertical](https://user-images.githubusercontent.com/42475717/45953761-eb2c2e00-bfbf-11e8-824f-297c18c2e021.PNG)
+
