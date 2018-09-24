@@ -8,7 +8,7 @@
 ## Task 2.4: List the inputs, outputs of the system and represent black box model:
 ![4](https://user-images.githubusercontent.com/42475717/45267440-4509f100-b421-11e8-863a-b610272be0b1.PNG)
 ## Task 2.5: Write the glass box representation of the above system:
-![5](https://user-images.githubusercontent.com/42475717/45267441-463b1e00-b421-11e8-84b6-cb493ebf2d39.PNG)
+![preview](https://user-images.githubusercontent.com/42475717/45948049-29533d00-c014-11e8-92d9-a0095ff18ef4.jpg)
 
 ## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions: 
 
