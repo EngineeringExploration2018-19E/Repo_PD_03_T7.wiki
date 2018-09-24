@@ -11,5 +11,7 @@
 
  ## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions: 
  
+![morphological chart](https://user-images.githubusercontent.com/42475717/45949625-1c394c80-c01a-11e8-888c-2a6d5f326019.PNG)
 
+![red](https://user-images.githubusercontent.com/42475717/45949613-16dc0200-c01a-11e8-9c87-4bb5c82b7390.PNG)
 
