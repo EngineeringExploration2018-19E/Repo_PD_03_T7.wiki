@@ -20,6 +20,7 @@
                                       Fig.1.3 Sand drawing robot
  ###  Design 4: 
 
+![img_20180924_163154621](https://user-images.githubusercontent.com/42475717/45952643-7efbfb00-bfbc-11e8-8bb4-562a0151db11.jpg)
 
                                     Fig.1.4 Crankset robot
 # Weightage for the stated objectives:
