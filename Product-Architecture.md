@@ -70,4 +70,4 @@
 
 ![51](https://user-images.githubusercontent.com/42475717/45953139-0c8c1a80-bfbe-11e8-8634-ef661c5f89b9.PNG)
 
-![img_20180924_163111272](https://user-images.githubusercontent.com/42475717/45953537-36920c80-bfbf-11e8-8cfd-60f693a0da97.jpg)
+ 
