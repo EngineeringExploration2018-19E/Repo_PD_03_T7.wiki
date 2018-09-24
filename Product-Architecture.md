@@ -67,3 +67,4 @@
 ||Portability|+14|Small and light weight|
 ||Use of standard parts|+4| Crank set mechanism and servomotors are used|
 ||Cost|+4|It is cost efficient |
+
