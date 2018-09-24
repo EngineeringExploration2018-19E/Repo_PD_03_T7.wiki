@@ -76,6 +76,7 @@
 # Interaction between subsystems:
 ## 1)User initiation:
 |User initiation||Control|Loading resources|
+|---------------|-|------|-----------------|
 |-|Material|0|1|
 |-|Data|1|0|
 |-|Energy|1|1|
@@ -83,12 +84,14 @@
 
 ## 2)Control:
 |Control||User initiation|Loading resources|
+|-------|-|--------------|-----------------|
 |-|Material|0|1|
 |-|Data|1|0|
 |-|Energy|1|1|
 |-|Spatial|1|0|
 ## 3)Loading resources:
 |Loading resources||Control|User initiation|
+|-----------------|-|------|---------------|
 |-|Material|1|0|
 |-|Data|1|1|
 |-|Energy|1|1|
