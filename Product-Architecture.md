@@ -1,23 +1,25 @@
 # Conceptual Designs:
 ###  Design 1:
-
+ ![preview2](https://user-images.githubusercontent.com/42475717/45952286-51fb1880-bfbb-11e8-8e3d-daf57de38805.jpg)
 
                                      Fig.1.1 Plotter drawing robot 
 
  ###  Design 2:
  
+![preview 3](https://user-images.githubusercontent.com/42475717/45952285-51fb1880-bfbb-11e8-81c7-1267c1efc381.jpg)
+
  
 
 
                                       Fig.1.2 Arm drawing robot
  ###  Design 3:
- 
+ ![img_20180924_163207479_3](https://user-images.githubusercontent.com/42475717/45952282-51628200-bfbb-11e8-8415-b0bbbb6cb1f4.jpg)
  
   
 
                                       Fig.1.3 Sand drawing robot
  ###  Design 4:
- 
+
 
                                     Fig.1.4 Crankset robot
 # Weightage for the stated objectives:
