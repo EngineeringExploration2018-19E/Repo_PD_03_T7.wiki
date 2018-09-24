@@ -68,8 +68,33 @@
 ||Use of standard parts|+4| Crank set mechanism and servomotors are used|
 ||Cost|+4|It is cost efficient |
 
+# List of subsystems:
+## 1)User initiation
+## 2)Control
+## 3)Loading resources
 
-![51](https://user-images.githubusercontent.com/42475717/45953139-0c8c1a80-bfbe-11e8-8634-ef661c5f89b9.PNG)
+# Interaction between subsystems:
+## 1)User initiation:
+|User initiation||Control|Loading resources|
+|-|Material|0|1|
+|-|Data|1|0|
+|-|Energy|1|1|
+|-|Spatial|1|0|
+
+## 2)Control:
+|Control||User initiation|Loading resources|
+|-|Material|0|1|
+|-|Data|1|0|
+|-|Energy|1|1|
+|-|Spatial|1|0|
+## 3)Loading resources:
+|Loading resources||Control|User initiation|
+|-|Material|1|0|
+|-|Data|1|1|
+|-|Energy|1|1|
+|-|Spatial|1|1|
+
+
 
 # Geometrical Layout:
 
