@@ -18,7 +18,7 @@
   
 
                                       Fig.1.3 Sand drawing robot
- ###  Design 4:
+ ###  Design 4: 
 
 
                                     Fig.1.4 Crankset robot
