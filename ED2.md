@@ -10,9 +10,6 @@
 ## Task 2.5: Write the glass box representation of the above system:
 
  ## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions: 
-
-![morph1](https://user-images.githubusercontent.com/42475717/45927282-e004cf80-bee5-11e8-853a-ddd268a7e2df.PNG)
-![morph2](https://user-images.githubusercontent.com/42475717/45927283-e09d6600-bee5-11e8-8999-7c89e34caec3.PNG)
-![blue](https://user-images.githubusercontent.com/42475717/45928568-88bd2a00-befa-11e8-871b-16959fa53b17.PNG)
+ 
 
 
