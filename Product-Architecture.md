@@ -99,7 +99,11 @@
 
 
 
-# Geometrical Layout:
 
-![geomertical](https://user-images.githubusercontent.com/42475717/45953761-eb2c2e00-bfbf-11e8-824f-297c18c2e021.PNG)
+# Clustering
+![img_20180925_154949907](https://user-images.githubusercontent.com/42475717/46009688-f2495e00-c0dd-11e8-81c7-bafe0998cba0.jpg)
+
+# Geometrical Layout:
+![img_20180924_163111272](https://user-images.githubusercontent.com/42475717/46009728-08571e80-c0de-11e8-9d1d-44664f983b9a.jpg)
+
 
