@@ -100,7 +100,7 @@
 
 
 
-# Clustering
+# Clustering:
 ![img_20180925_154949907](https://user-images.githubusercontent.com/42475717/46009688-f2495e00-c0dd-11e8-81c7-bafe0998cba0.jpg)
 
 # Geometrical Layout:
