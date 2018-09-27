@@ -69,12 +69,12 @@
 ||Cost|+4|It is cost efficient |
 
 # List of subsystems:
-## 1)User initiation
-## 2)Control
-## 3)Loading resources
+## 1)User initiation Unit
+## 2)Control Unit
+## 3)Loading resources Unit
 
 # Interaction between subsystems:
-## 1)User initiation:
+## 1)User initiation Unit:
 |User initiation||Control|Loading resources|
 |---------------|-|------|-----------------|
 |-|Material|0|1|
@@ -82,14 +82,14 @@
 |-|Energy|1|1|
 |-|Spatial|1|0|
 
-## 2)Control:
+## 2)Control Unit:
 |Control||User initiation|Loading resources|
 |-------|-|--------------|-----------------|
 |-|Material|0|1|
 |-|Data|1|0|
 |-|Energy|1|1|
 |-|Spatial|1|0|
-## 3)Loading resources:
+## 3)Loading Unit:
 |Loading resources||Control|User initiation|
 |-----------------|-|------|---------------|
 |-|Material|1|0|
