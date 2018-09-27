@@ -71,7 +71,7 @@
 # List of subsystems:
 ## 1)User initiation Unit
 ## 2)Control Unit
-## 3)Loading resources Unit
+## 3)Loading Unit
 
 # Interaction between subsystems:
 ## 1)User initiation Unit:
