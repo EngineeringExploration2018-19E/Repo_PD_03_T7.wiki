@@ -105,6 +105,7 @@
 
 # Geometrical Layout:
   
-![img_20180925_160801618](https://user-images.githubusercontent.com/42475717/46010258-a4cdf080-c0df-11e8-8f23-3aa5c0ce5e9b.jpg)
+![geometric](https://user-images.githubusercontent.com/42475717/46935861-4b3b5080-d011-11e8-9cf8-51c5bc452c91.jpg)
+
 
 
