@@ -1,3 +1,9 @@
+## FLow chart:
+
+
+
+## Programming:
+
 #include <Stepper.h>
 
 const int stepsPerRevolution = 200;  
@@ -49,3 +55,4 @@ myStepper1.step(-stepsPerRevolution);
   //delay(500); 
 
 }
+
