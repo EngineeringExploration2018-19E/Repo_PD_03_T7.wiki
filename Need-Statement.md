@@ -1,0 +1,1 @@
+##  “In an art and craft supply store there is a need for a machine which draws shapes and patterns on paper for further use”
