@@ -24,5 +24,5 @@ At the end of the sprint 2 we had expected that our project would accept the pro
 
 ## Test Results:
 
-Stepper motors were able to rotate as per the given rotations in the programming and it did work as expected.
+Stepper motors were able to rotate as per the given rotations in the programming and it worked according to our expectation.
 
