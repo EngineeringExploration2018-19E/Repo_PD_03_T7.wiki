@@ -6,11 +6,12 @@
 
 ## Photo of circuit connections:
 
+![9](https://user-images.githubusercontent.com/42496004/49598470-b9164f80-f9a4-11e8-84a7-5ae4200629f3.PNG)
+
+
 ## Test Plan:
 
 At the end of the sprint 2 we had expected that our project would accept the program and the stepper motors would move according to the rotations given in the programming.
-
-![9](https://user-images.githubusercontent.com/42496004/49598470-b9164f80-f9a4-11e8-84a7-5ae4200629f3.PNG)
 
 ## Flow chart:
 
