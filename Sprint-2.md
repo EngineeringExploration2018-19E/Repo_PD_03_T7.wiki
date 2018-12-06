@@ -8,6 +8,7 @@
 
 ![9](https://user-images.githubusercontent.com/42496004/49598470-b9164f80-f9a4-11e8-84a7-5ae4200629f3.PNG)
 
+                                               fig.1 Materials
 
 ## Test Plan:
 
@@ -17,10 +18,12 @@ At the end of the sprint 2 we had expected that our project would accept the pro
 
 ![8](https://user-images.githubusercontent.com/42496004/49598468-b87db900-f9a4-11e8-8e63-861cde903153.PNG)
 
-## Circuit connection:
+## Circuit connections:
 
 ![10](https://user-images.githubusercontent.com/42496004/49598471-b9164f80-f9a4-11e8-951c-8b0c17dea9e8.PNG)
 
+                                              fig.2 Circuit connections
+                                         
 
 ## Test Results:
 
