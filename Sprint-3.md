@@ -60,6 +60,8 @@ myStepper1.step(-stepsPerRevolution);
 
 ## Model:
 
+ 
+![13](https://user-images.githubusercontent.com/42496004/49600708-d568bb00-f9a9-11e8-940d-423b7df782d9.PNG)
   
 
                                                 fig.1 Lets Draw Bot
