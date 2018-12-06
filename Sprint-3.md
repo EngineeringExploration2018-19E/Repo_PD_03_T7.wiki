@@ -1,5 +1,7 @@
 ## FLow chart:
 
+ 
+![12](https://user-images.githubusercontent.com/42496004/49600299-e533cf80-f9a8-11e8-9061-4c79a71b87b4.PNG)
 
 
 ## Programming:
