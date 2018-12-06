@@ -58,3 +58,9 @@ myStepper1.step(-stepsPerRevolution);
 
 }
 
+## Model:
+
+  
+
+                                                fig.1 Lets Draw Bot
+
