@@ -9,17 +9,19 @@
 
 ## 3D Modelling:
 
-1.Base of Gondola:
 
 ![1](https://user-images.githubusercontent.com/42496004/49597703-02659f80-f9a3-11e8-9f52-88c0babdaf1f.PNG)
 
-2.Vicer:
+                                   fig.1 Base of Gondola
 
 ![2](https://user-images.githubusercontent.com/42496004/49597704-02659f80-f9a3-11e8-9522-4ca9f023c3b8.PNG)
 
-3.Ball bearing holder:
+                                      fig.2 Vicer
+
 
 ![3](https://user-images.githubusercontent.com/42496004/49597706-02fe3600-f9a3-11e8-94ce-f1a39bbefa04.PNG)
+
+                                fig.3 Ball bearing holder
 
 ## Test Plan:
 
@@ -30,6 +32,7 @@ used ball bearings to apply weight on gondola and hooks to tie the timing belt.
 
 ![4](https://user-images.githubusercontent.com/42496004/49597707-02fe3600-f9a3-11e8-99b8-0a7f76982262.PNG)
 
+                                fig.4 Gondola(Pen holder)
 ## Flow chart:
 
 ![5](https://user-images.githubusercontent.com/42496004/49597708-0396cc80-f9a3-11e8-95a4-61d8867f51f8.PNG)
