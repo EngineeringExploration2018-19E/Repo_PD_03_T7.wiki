@@ -1,14 +1,25 @@
-## SPRINT 2:
+## SPRINT 2:Circuit connections and Movement
 
-## Circuit connections and Movement.
+## Bill of materials:
+ 
+![7](https://user-images.githubusercontent.com/42496004/49598467-b87db900-f9a4-11e8-929e-b091e468bd7d.PNG)
 
-## Bill of materials.
-
-## Photo of circuit connections.
+## Photo of circuit connections:
 
 ## Test Plan:
 
-At the end of the s[print 2 we had expected that our project would accept the program and the stepper motors would move according to the rotations given in the programming.
+At the end of the sprint 2 we had expected that our project would accept the program and the stepper motors would move according to the rotations given in the programming.
+
+![9](https://user-images.githubusercontent.com/42496004/49598470-b9164f80-f9a4-11e8-84a7-5ae4200629f3.PNG)
+
+## Flow chart:
+
+![8](https://user-images.githubusercontent.com/42496004/49598468-b87db900-f9a4-11e8-8e63-861cde903153.PNG)
+
+## Circuit connection:
+
+![10](https://user-images.githubusercontent.com/42496004/49598471-b9164f80-f9a4-11e8-951c-8b0c17dea9e8.PNG)
+
 
 ## Test Results:
 
